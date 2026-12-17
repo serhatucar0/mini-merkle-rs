@@ -48,6 +48,7 @@ fn main() {
     println!("\n--- Merkle Root (Kök Hash) ---");
     println!("{}", yapraklar[0]);
 }
+#[allow(dead_code)]
 fn merkle_root_hesapla(veriler: Vec<&str>) -> String {
     let mut yapraklar: Vec<String> = veriler.iter().map(|v| hash_hesapla(v)).collect();
 
